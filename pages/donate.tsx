@@ -30,11 +30,6 @@ const DonatePage: React.FC = () => {
     AYAPay: false,
   });
 
-  const qrImages = {
-    kbzPay: '/images/wkhs_kbz.jpg',
-    AYAPay: '/images/wkhs_aya.jpg',
-  };
-
   return (
     <Box
       bg="white"
@@ -149,13 +144,6 @@ const DonatePage: React.FC = () => {
               <ModalCloseButton />
               <ModalBody textAlign="center" pb={6}>
                 <VStack spacing={4}>
-                  <Image
-                    src={qrImages.kbzPay}
-                    alt="KBZ Pay QR Code"
-                    width={200}
-                    height={300}
-                    style={{ margin: '0 auto' }}
-                  />
                   <Text fontSize="sm" color="gray.800">
                     09765127445 <br />
                     Htet Yadanar Myo
@@ -211,13 +199,6 @@ const DonatePage: React.FC = () => {
               <ModalCloseButton />
               <ModalBody textAlign="center" pb={6}>
                 <VStack spacing={4}>
-                  <Image
-                    src={qrImages.AYAPay}
-                    alt="AYA Pay QR Code"
-                    width={200}
-                    height={300}
-                    style={{ margin: '0 auto' }}
-                  />
                   <Text fontSize="sm" color="gray.800">
                     09765127445 <br />
                     Htet Yadanar Myo
