@@ -27,11 +27,6 @@ const DonatePage: React.FC = () => {
     AYAPay: '9876-5432-1098',
   };
 
-  const qrImages = {
-    kbzPay: '/images/wkhs_kbz.jpg',
-    AYAPay: '/images/wkhs_aya.jpg',
-  };
-
   // Generate a unique key when the component mounts
   useEffect(() => {
     const generateUniqueKey = (): string => {
@@ -253,13 +248,6 @@ const DonatePage: React.FC = () => {
               bodyStyle={{ backgroundColor: isDarkMode ? '#1a1a1a' : '#ffffff', color: isDarkMode ? '#ffffff' : '#1a1a1a', transition: 'background-color 0.3s ease, color 0.3s ease' }}
             >
               <div style={{ textAlign: 'center' }}>
-                <Image
-                  src={qrImages.kbzPay}
-                  alt="KBZ Pay QR Code"
-                  width={200}
-                  height={300}
-                  style={{ margin: '0 auto' }}
-                />
                 <Paragraph
                   style={{ fontSize: '14px', color: isDarkMode ? '#cccccc' : '#1a1a1a', marginTop: '20px', padding: '20px', transition: 'color 0.3s ease' }}
                 >
@@ -318,13 +306,6 @@ const DonatePage: React.FC = () => {
               bodyStyle={{ backgroundColor: isDarkMode ? '#1a1a1a' : '#ffffff', color: isDarkMode ? '#ffffff' : '#1a1a1a', transition: 'background-color 0.3s ease, color 0.3s ease' }}
             >
               <div style={{ textAlign: 'center' }}>
-                <Image
-                  src={qrImages.AYAPay}
-                  alt="AYA Pay QR Code"
-                  width={200}
-                  height={300}
-                  style={{ margin: '0 auto' }}
-                />
                 <Paragraph
                   style={{ fontSize: '14px', color: isDarkMode ? '#cccccc' : '#1a1a1a', marginTop: '20px', padding: '20px', transition: 'color 0.3s ease' }}
                 >
