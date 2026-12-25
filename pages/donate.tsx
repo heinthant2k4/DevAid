@@ -231,12 +231,10 @@ const DonatePage: React.FC = () => {
                         >
                             <div style={{ textAlign: 'center' }}>
 <<<<<<< HEAD
-                                <Image src="/images/wkhs_kbz.jpg" alt="KBZ Pay QR Code" width={200} height={200} style={{ margin: '0 auto' }} />
                                 <Paragraph style={{ fontSize: '14px', color: isDarkMode ? '#ffffff' : '#000000', marginTop: '20px', transition: 'color 0.5s ease' , padding: '20px' }}>
                                 09765127445 <br></br>
                                 Htet Yadanar Myo
 =======
-                                <Image src="/images/wkhs_kbz.jpg" alt="KBZ Pay QR Code" width={200} height={300} style={{ margin: '0 auto' }} />
                                 <Paragraph style={{ fontSize: '14px', color: isDarkMode ? '#ffffff' : '#000000', marginTop: '20px', transition: 'color 0.5s ease', padding: '20px' }}>
                                     09765127445 <br />
                                     Htet Yadanar Myo
@@ -280,12 +278,10 @@ const DonatePage: React.FC = () => {
                         >
                             <div style={{ textAlign: 'center' }}>
 <<<<<<< HEAD
-                                <Image src="/images/wkhs_aya.jpg" alt="AYA Pay QR Code" width={200} height={200} style={{ margin: '0 auto' }} />
                                 <Paragraph style={{ fontSize: '14px', color: isDarkMode ? '#ffffff' : '#000000', marginTop: '20px', transition: 'color 0.5s ease'  , padding: '20px'}}>
                                 09765127445 <br></br>
                                 Htet Yadanar Myo
 =======
-                                <Image src="/images/wkhs_aya.jpg" alt="AYA Pay QR Code" width={200} height={300} style={{ margin: '0 auto' }} />
                                 <Paragraph style={{ fontSize: '14px', color: isDarkMode ? '#ffffff' : '#000000', marginTop: '20px', transition: 'color 0.5s ease', padding: '20px' }}>
                                     09765127445 <br />
                                     Htet Yadanar Myo
